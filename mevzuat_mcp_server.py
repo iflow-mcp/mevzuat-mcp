@@ -1563,7 +1563,7 @@ async def search_within_kurum_yonetmelik(
 def main():
     logger.info(f"Starting {app.name} server...")
     try:
-        app.run()
+        app.run(transport="stdio")
     except KeyboardInterrupt:
         logger.info(f"{app.name} server shut down by user.")
     except Exception:

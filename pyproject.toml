@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mevzuat-mcp"
+name = "iflow-mcp_mevzuat-mcp"
 version = "1.0.0"
 description = "MCP Server for Turkish Legislation - 18 tools for comprehensive access to Turkish laws, decrees, regulations and circulars"
 readme = "README.md"
